@@ -1,0 +1,79 @@
+[
+ {
+  "start": 1350,
+  "end": 1410,
+  "score": 48.5,
+  "status": "REVIEW",
+  "hard_block": [],
+  "woman_flags": [
+   "\\bmujer(es)?\\b"
+  ],
+  "censor_segments": [],
+  "sample": "¡Vamos a la vaina aquí! Tú y yo somos los policías. ¡Que loco! ¡Que loco! ¡Que loco! ¡Somos auténticos! Ok, tú eres mi abogado. Este motor m"
+ },
+ {
+  "start": 1080,
+  "end": 1140,
+  "score": 46.5,
+  "status": "REJECTED",
+  "hard_block": [
+   "\\bmami\\b"
+  ],
+  "woman_flags": [
+   "\\bmujer(es)?\\b",
+   "\\bella\\b"
+  ],
+  "censor_segments": [
+   {
+    "start": 1083,
+    "end": 1084,
+    "text": "¡Ella es mami!"
+   }
+  ],
+  "sample": "¡A la mía! ¡Ella es mami! ¡Aquí va a estar conmigo! ¡Vamos a atrascar! ¡Pu-pupu-pupu-pupu! ¡Que me de lo pepazo! ¡Para no me de una... no! ¡"
+ },
+ {
+  "start": 1110,
+  "end": 1170,
+  "score": 41.5,
+  "status": "REVIEW",
+  "hard_block": [],
+  "woman_flags": [
+   "\\bella\\b"
+  ],
+  "censor_segments": [],
+  "sample": "Y tú eres la que va a tener que manejar. ¡Súbete allá la policía! ¡Súbete allá la policía! ¡Súbete allá la policía! ¡Ella tiene cara de poli"
+ },
+ {
+  "start": 1170,
+  "end": 1230,
+  "score": 40.0,
+  "status": "REVIEW",
+  "hard_block": [],
+  "woman_flags": [
+   "\\bmujer(es)?\\b"
+  ],
+  "censor_segments": [],
+  "sample": "Vamos a ir a aparecer. ¡Está hasta la chimosa! ¡Está dos chimos! ¡Oye! Entonces... Pásame un guokitoki. Tú vas a ver... Esa es la misma guok"
+ },
+ {
+  "start": 1200,
+  "end": 1260,
+  "score": 36.0,
+  "status": "REJECTED",
+  "hard_block": [
+   "\\bmami\\b"
+  ],
+  "woman_flags": [
+   "\\bmujer(es)?\\b"
+  ],
+  "censor_segments": [
+   {
+    "start": 1251,
+    "end": 1252,
+    "text": "Ya quedé, mami."
+   }
+  ],
+  "sample": "¡Lodo! ¿Quién? Porque ya lo agarraron. Porque lo agarraron. No lo puedo todavía. ¡A Lodo! ¿Cuándo es? Cuando él tenga el piso. Yo la pelearé"
+ }
+]

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+cookies.txt
+chunks/
+queue/
+approved/
+posted/
+logs/
+*.mp4
+*.onnx
+.DS_Store
