@@ -49,8 +49,8 @@ this pipeline respects that by design.
 ## Quick start
 
 ```bash
-git clone https://github.com/JelfferyDuran/alofoke-clipper.git
-cd alofoke-clipper
+git clone https://github.com/JelfferyDuran/Xtremeklipper.git
+cd Xtremeklipper
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 # YuNet face model (232 KB) from OpenCV Zoo:
