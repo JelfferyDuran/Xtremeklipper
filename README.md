@@ -88,8 +88,17 @@ python3 src/detect.py transcript.json --top 8
 | `src/clipper.py` | v1 editor — blur-pad vertical, bold captions |
 | `src/clipper2.py` | v2 editor — pan, jump cuts, punch zooms, slow/fast motion |
 | `src/clipper3.py` | v3 editor — face/gesture snap zooms (current) |
+| `src/render_queue.py` | Glue: cuts CLEAN windows (censor segments removed) into the render queue |
+| `src/captions.py` | Per-platform caption sidecars with credit + hashtags |
+| `src/verify.py` | The gate: 1080×1920, h264, **48000 Hz** or the clip doesn't ship |
+| `config.example.json` | Every tunable in one place — show, watcher, detector, render, distribution |
 | `SKILL.md` | The pipeline packaged as an agent skill |
 | `AGENT.md` | A ready-to-run agent definition (job, tools, rules, outcomes) |
+| `HERMES.md` | Enhancement guide + backlog for the resident agent who runs it |
+| `docs/PLAYBOOK.md` | Everything learned in production: the OpusClip test, editor evolution, rights matrix, takedown drill |
+| `docs/CONTENT_RULES.md` | The standing content law, and how the filter enforces it |
+| `docs/DISTRIBUTION.md` | Per-platform field guide (IG, FB, TikTok, X — and why not YouTube) |
+| `docs/TROUBLESHOOTING.md` | Bot-walls, the silent-audio trap, PyAV pin, approval expiry |
 | `examples/` | Real detector output from the test broadcast |
 
 ## The rules it lives by

@@ -27,6 +27,8 @@ Instagram, Facebook and X with credit to the source show.
 ## Allowed tools
 
 - This repository's scripts (`src/`) and their documented CLIs
+- The knowledge base in `docs/` — it is your memory; read the PLAYBOOK
+  before improvising, and `HERMES.md` for your enhancement backlog
 - ffmpeg / ffprobe, yt-dlp (with the owner's browser cookies), faster-whisper
 - The owner's connected social connectors for Instagram and Facebook
 - Browser sessions the owner has signed in, for TikTok and X

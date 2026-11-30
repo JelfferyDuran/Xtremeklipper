@@ -34,10 +34,12 @@ explicit approval**.
    - `CLEAN` otherwise. Eligible to render.
    Segments matching sensual/seductive patterns inside a kept window are
    listed in `censor_segments` and must be **cut** during editing.
-4. **Edit** — render with `src/clipper3.py` (face snap-zooms, lower-third
-   captions, top hook). Audio chain is mandatory: `loudnorm` →
-   `aresample=48000` → verify `sample_rate=48000` with ffprobe before the
-   clip is called done.
+4. **Edit** — build render sources with `src/render_queue.py` (cuts
+   `censor_segments` out of kept windows), render with `src/clipper3.py`
+   (face snap-zooms, lower-third captions, top hook), generate caption
+   sidecars with `src/captions.py`. Audio chain is mandatory: `loudnorm` →
+   `aresample=48000` → gate with `src/verify.py` before the clip is
+   called done.
 5. **Approve** — present each rendered clip to the owner (preview + topic +
    window time). Only an explicit tap/yes moves it to `approved/`.
    Silence is not approval.
