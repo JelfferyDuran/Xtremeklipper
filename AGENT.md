@@ -59,7 +59,9 @@ Instagram, Facebook and X with credit to the source show.
 - Audio law: `loudnorm` without `aresample=48000` produces clips that play
   silent on TikTok/iOS. Verify every render.
 - Editor law: zooms go to faces and gestures, fast in and fast out,
-  transition-style. Captions sit low; the hook sits on top for 3 seconds.
+  transition-style. **Captions sit LOW — never in the middle of the frame**
+  (owner's hard rule, re-confirmed Nov 30, 2026); the hook sits on top for
+  3 seconds. Only v3 renders are postable — never post a v1/v2 render.
 
 ## How you report
 

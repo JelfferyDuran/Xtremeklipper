@@ -48,6 +48,17 @@ explicit approval**.
    every caption. Verify each post from the platform's own receipt/URL
    before reporting it as published; a "processing" state is not "posted".
 
+## Editor law (standing, non-negotiable)
+
+- **Captions sit LOW — never in the middle of the frame.** Middle captions
+  cover faces and look amateur; this was the v1 flaw and the owner called
+  it out again on Nov 30, 2026 after a v1 render was posted by mistake.
+  Lower-third captions, hook on top for 3 s, always. Never ship a render
+  whose captions cross the middle band — check a frame before approving.
+- Zooms go to faces and gestures, fast in and fast out, transition-style.
+- Only the current editor (v3) produces postable renders. **Never post a
+  v1/v2 render** — re-render the window with v3 first.
+
 ## Content rules (standing, non-negotiable)
 
 - Funny and viral, but **clean**: no woman-centered content, no sensual
